@@ -1,0 +1,50 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# Environment Variables
+config/.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary Files
+tempCodeRunnerFile.py
+*.tmp
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Tensorflow Logs
+logs/
+events.out.tfevents.*
+
+# Model Checkpoints
+*.h5
+*.ckpt
+*.weights.h5
+
+# Cache
+.cache/
