@@ -70,7 +70,7 @@ PlantVision-AI/
 Clone repository:
 
 ```bash
-git clone 
+git clone https://github.com/difarkry/PlantVision-AI.git
 cd PlantVision-AI
 ```
 
